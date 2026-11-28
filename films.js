@@ -1710,7 +1710,7 @@ window.FILMS = [
   {
     "feeling": "liked-plus",
     "id": "77542c58102e38f8",
-    "image": "https://s.movieinsider.com/images/war-machine/p/600//963728_m1772748715.jpg",
+    "image": "/images/963728_m1772748715.jpg",
     "imdbRating": 6.3,
     "imdbRatingCheckedAt": "2026-11-28",
     "imdbRatingSource": "https://www.imdb.com/title/tt15940132/",
@@ -1919,5 +1919,18 @@ window.FILMS = [
     "title": "Liar Liar",
     "type": "film",
     "year": 1997
+  },
+  {
+    "feeling": "liked",
+    "id": "a6718567bb074ef2",
+    "image": "/images/poster-predestination.jpg",
+    "imdbRating": 7.4,
+    "imdbRatingCheckedAt": "2026-11-28",
+    "imdbRatingSource": "https://www.imdb.com/title/tt2397535/",
+    "posterSource": "https://www.imdb.com/title/tt2397535/",
+    "note": "I liked the unexpected story and ending, and it reminded me a little of the TV series Dark. The “I’m My Own Grandpa” song was especially memorable. It’s a good story.",
+    "title": "Predestination",
+    "type": "film",
+    "year": 2014
   }
 ];
