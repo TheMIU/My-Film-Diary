@@ -1932,5 +1932,18 @@ window.FILMS = [
     "title": "Predestination",
     "type": "film",
     "year": 2014
+  },
+  {
+    "feeling": "not-for-me",
+    "id": "866746ff059b2076",
+    "image": "/images/poster-deliver-us-from-evil.jpg",
+    "imdbRating": 6.2,
+    "imdbRatingCheckedAt": "2026-12-13",
+    "imdbRatingSource": "https://www.imdb.com/title/tt2377322/",
+    "note": "Not bad, but it wasn’t really my type.",
+    "posterSource": "https://www.imdb.com/title/tt2377322/",
+    "title": "Deliver Us from Evil",
+    "type": "film",
+    "year": 2014
   }
 ];
