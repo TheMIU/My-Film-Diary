@@ -247,7 +247,7 @@ window.FILMS = [
     "imdbRatingCheckedAt": "2026-10-10T04:59:36.314678+00:00",
     "imdbRatingSource": "https://www.imdb.com/title/tt0360486/",
     "imdbVotes": 414266,
-    "note": "",
+    "note": "I really liked the symbolism and the characters, especially John. He bargains with his own life, dealing with both God and the Devil to shape his own destiny. What caught my attention was his ego. He acts like he can outsmart them both.",
     "originalImage": "/images/11e40452c109feee.jpg",
     "posterSource": "https://www.imdb.com/title/tt0360486/",
     "title": "Constantine",
