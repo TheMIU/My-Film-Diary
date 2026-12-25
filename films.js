@@ -298,14 +298,14 @@ window.FILMS = [
     "year": 2024
   },
   {
-    "feeling": "unrated",
+    "feeling": "loved",
     "id": "c5d3a12699aa99dc",
     "image": "/images/poster-c5d3a12699aa99dc.jpg",
     "imdbRating": 8,
     "imdbRatingCheckedAt": "2026-10-10T04:59:36.314678+00:00",
     "imdbRatingSource": "https://www.imdb.com/title/tt1160419/",
     "imdbVotes": 1094533,
-    "note": "",
+    "note": "What stood out to me in the first two films was the worldbuilding and politics. I paid less attention to the sci-fi elements at first, but I was curious about how it all ended. Looking into the original books, I found the history of the war between humans and thinking machines, which felt especially relevant to me.",
     "originalImage": "/images/c5d3a12699aa99dc.jpg",
     "posterSource": "https://www.imdb.com/title/tt1160419/",
     "title": "Dune",
@@ -313,14 +313,14 @@ window.FILMS = [
     "year": 2021
   },
   {
-    "feeling": "unrated",
+    "feeling": "loved",
     "id": "875d140d54bf6e79",
     "image": "/images/poster-875d140d54bf6e79.jpg",
     "imdbRating": 8.4,
     "imdbRatingCheckedAt": "2026-10-10T04:59:36.314678+00:00",
     "imdbRatingSource": "https://www.imdb.com/title/tt15239678/",
     "imdbVotes": 798013,
-    "note": "",
+    "note": "What stood out to me in the first two films was the worldbuilding and politics. I paid less attention to the sci-fi elements at first, but I was curious about how it all ended. Looking into the original books, I found the history of the war between humans and thinking machines, which felt especially relevant to me.",
     "originalImage": "/images/875d140d54bf6e79.jpg",
     "posterSource": "https://www.imdb.com/title/tt15239678/",
     "title": "Dune: Part Two",
@@ -1945,5 +1945,41 @@ window.FILMS = [
     "title": "Deliver Us from Evil",
     "type": "film",
     "year": 2014
+  },
+  {
+    "feeling": "mixed",
+    "id": "229ff22b9fef7b7e",
+    "image": "/images/poster-dune-prophecy.jpg",
+    "note": "It was okay, but it felt incomplete. I watched it mainly because I’m a fan of Dune.",
+    "posterSource": "https://www.imdb.com/title/tt10466872/",
+    "title": "Dune: Prophecy",
+    "type": "series",
+    "year": 2024
+  },
+  {
+    "feeling": "loved",
+    "id": "16770a1f5fff9b39",
+    "image": "/images/poster-dune-part-three.jpg",
+    "imdbRating": 7.8,
+    "imdbRatingCheckedAt": "2026-12-24",
+    "imdbRatingSource": "https://www.imdb.com/title/tt31378509/",
+    "note": "The music was my favorite part of the film. I also loved how the story ended.",
+    "posterSource": "https://www.imdb.com/title/tt31378509/",
+    "title": "Dune: Part Three",
+    "type": "film",
+    "year": 2026
+  },
+  {
+    "feeling": "liked",
+    "id": "32c62adc29f9bd37",
+    "image": "/images/poster-princess-mononoke.jpg",
+    "imdbRating": 8.3,
+    "imdbRatingCheckedAt": "2026-12-25",
+    "imdbRatingSource": "https://www.imdb.com/title/tt0119698/",
+    "note": "The artwork and story were amazing. The little white forest spirits, the Kodama, really caught my attention. I especially liked their design and the rattling sound they make when they tilt their heads.",
+    "posterSource": "https://www.imdb.com/title/tt0119698/",
+    "title": "Princess Mononoke",
+    "type": "film",
+    "year": 1997
   }
 ];
