@@ -1981,5 +1981,18 @@ window.FILMS = [
     "title": "Princess Mononoke",
     "type": "film",
     "year": 1997
+  },
+  {
+    "feeling": "liked-plus",
+    "id": "75ae51dc721fa72e",
+    "image": "/images/poster-dark-city.jpg",
+    "imdbRating": 7.5,
+    "imdbRatingCheckedAt": "2026-12-25",
+    "imdbRatingSource": "https://www.imdb.com/title/tt0118929/",
+    "note": "What stayed with me was how much their world reminded me of ours. If we were part of an experiment too, how would we know? We don't even know what happens after we die. I think we all share that feeling of uncertainty.",
+    "posterSource": "https://www.imdb.com/title/tt0118929/",
+    "title": "Dark City",
+    "type": "film",
+    "year": 1998
   }
 ];
